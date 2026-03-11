@@ -1,0 +1,14 @@
+#Join
+##Motivação: juntar dois data frames, agregando informações laterais - colunas.
+##Nota: Uma ou mais colunas devem ser iguais em ambos os data frames.
+
+###Estrutura:
+df_join = df_1.join(df_2, 'COLUNA_CHAVE', how = 'xxx')
+
+#COLUNA_CHAVE (variável de elo) - esta coluna deve estar em ambos os data frames. Pode ser um vetor.
+
+#xxx - pode ser:
+##inner - interseção entre os data frames. Vai considerara todas as observações em comuns de ambos os data frames, considerando a COLUNA_CHAVE.
+##left - vai retornar todos os elementos da COLUNA_CHAVE de df_1.
+##right - vai retornar todos os elementos da COLUNA_CHAVE de df_2.
+##outer - vai retornar todas as categorias da COLUNA_CHAVE de ambos os data frames.

@@ -1,0 +1,3 @@
+#Remover linhas repetidas num dataframe
+
+df_v2 = df.distinct()

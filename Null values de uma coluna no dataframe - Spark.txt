@@ -1,0 +1,3 @@
+#Contar quantos valores nulos existem numa coluna
+
+df.select([SF.count(SF.when(SF.col('NOME_DA_COLUNA').isNull(),True))]).show()

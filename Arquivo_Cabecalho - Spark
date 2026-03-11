@@ -1,0 +1,20 @@
+#Arquivo cabeçalho
+
+#Importar o módulo Spark
+import findspark
+
+findspark.init()
+
+#Importar uma sessão Spark
+from pyspark.sql import SparkSession
+
+#Criar uma sessão Spark
+spark = SparkSession.builder.appName('IC13').getOrCreate()
+
+spark
+
+
+#Abrir o arquivo - Netse contexto, é abrir um arquivo CSV
+df_v = spark.read.csv("hist_venda_3M.csv", sep = ",", header = "true", inferSchema = "false")
+#Volumetria
+df_v.count() 

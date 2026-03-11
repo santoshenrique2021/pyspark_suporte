@@ -1,0 +1,9 @@
+#Ordenar os valores
+
+df.orderBy("NOME_DA_VARIAVEL", ascending = XX)
+
+#O nome da variável pode ser uma lista
+#XX - pode ser False - aí ordena do maior para o menor
+#XX - pode ser True - aí ordena do menor para o maior
+
+#OBS - no ascending também pode passar uma lista

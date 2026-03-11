@@ -1,0 +1,3 @@
+#Média de uma coluna
+
+df.agg({'NOME_DA_COLUNA': 'avg'}).show()

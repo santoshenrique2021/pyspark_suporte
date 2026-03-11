@@ -1,0 +1,6 @@
+#Criar uma nova coluna e adicionar no dataframe
+
+##Através de withColumn
+###Com esse comando, é possível criar ou editar uma variável já existente
+
+df = df.withColumn("NOME_DA_COLUNA", operação que deseja fazer)

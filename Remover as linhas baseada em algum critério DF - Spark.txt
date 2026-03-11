@@ -1,0 +1,6 @@
+#Remover as linhas baseada em algum critério 
+## Exemplo - remover as linhas cujo CPF é 00000000000
+
+df_v2 = df.where(df.NOME_DA_VARIAVEL XX "00000000000")
+
+XX - é o teste de comparação a ser feito. Pode ser >, <, ==, !=

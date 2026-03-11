@@ -1,0 +1,13 @@
+#Manipulação de caracteres de uma string
+
+##Função aplicada: regexp [regular expression]
+###Onde: from pyspark.sql import functions as SF
+
+##regexp - como usar
+SF.regexp_replace(df["NOME_DA_VARIAVEL"], 'XXX', 'AAA')
+
+#XXX pode ser [^0-9]: vai pegar tudo menos os números
+#XXX pode ser [0-9]: vai pegar todos os números
+#XXX pode ser [^0-9]: vai pegar tudo menos os números
+
+#As definições XXX serão substituídas pelo termo AAA.

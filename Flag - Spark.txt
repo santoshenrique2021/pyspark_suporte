@@ -1,0 +1,12 @@
+#Criar uma variável Flag
+##Flag é uma variável binária categórica. Exemplo - S ou N
+##Criar uma Flag a partir de uma variável existente
+
+#Utiliza o comando when
+##when está presente no módulo functions (SF). when é similar a ideia do if else
+##when otherwise
+
+##contains vê se existe um caracter ou sequência de caracteres comuns na string
+
+df= df.withColumn("NOME_DA_FLAG", 
+SF.when(df.NOME_DA_VARIAVEL_DE_REFERENCIA.contains("(0)") | df.NOME_DA_VARIAVEL_DE_REFERENCIA.isNull(), "N").otherwise(SF.lit("S"))) 

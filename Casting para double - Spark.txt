@@ -1,0 +1,5 @@
+#Cast para double
+#Contexto - estou com uma variável de um tipo e quero converter para double
+
+from pyspark.sql.types import DoubleType
+df = df.withColumn('VARIAVEL_DOUBLE', df['VARIAVEL_DOUBLE'].cast(DoubleType))

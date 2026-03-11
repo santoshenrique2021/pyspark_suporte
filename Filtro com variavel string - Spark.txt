@@ -1,0 +1,10 @@
+#Criar Filtros
+##Abordagem SQL
+##Não utilizar em variável de data
+
+##Múltiplos filtros
+df.filter("VARIAVEL_1 XX VALOR_COMPARADO and (or) VARIAVEL_2 XX VALOR_COMPARADO")
+
+#XX condição: >,<,==,!=,<=,>=
+
+###OBS - Outro ponto interessante de ser destacado é que em uma query no formato string não existe diferença entre os operadores = e ==

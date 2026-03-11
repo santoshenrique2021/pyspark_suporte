@@ -1,0 +1,19 @@
+#Objetivo - Calcular múltiplas taxas de maus em um dataframe
+##Motivação - Existe uma coluna categórica que especifica a localidade (origem) da observação
+
+#Etapa 1 - Aplica Window Function
+windowSpec  = Window.partitionBy("VARIÁVEL_CATEGÓRICA_QUE_ESPECIFICA_O_GRUPO").orderBy("VARIÁVEL_CATEGÓRICA_QUE_ESPECIFICA_O_GRUPO")
+
+#Etapa 2 - Criar três variáveis: LINHA, TOTAL_MAUS_GRUPO, TOTAL_GRUPO   
+df_suporte = df_ap_v2.withColumn("LINHA", SF.row_number().over(windowSpec)).withColumn("TOTAL_MAUS_GRUPO", SF.sum(SF.col("ALVO")).over(windowSpec)).withColumn("TOTAL_GRUPO", SF.count(SF.col("VARIÁVEL_CATEGÓRICA_QUE_ESPECIFICA_O_GRUPO")).over(windowSpec))
+##LINHA - vai contar a posição da observação condicionada ao seu respectivo grupo
+##TOTAL_MAUS_GRUPO - total de maus por grupo
+##TOTAL_GRUPO - total de observações por grupo   
+
+#Etapa 3 - Cria a variávei TAXA_MAUS
+df_suporte = df_suporte.withColumn("TAXA_MAUS",  SF.round(df_suporte.TOTAL_MAUS_GRUPO/df_suporte.TOTAL_GRUPO*100,2))
+##TAXA_MAUS - é a razão entre TOTAL_MAUS_GRUPO e TOTAL_GRUPO
+
+#Etapa 4 - Exibe os resultados
+df_suporte.filter(df_suporte.LINHA==1).select(["VARIÁVEL_CATEGÓRICA_QUE_ESPECIFICA_O_GRUPO", "TAXA_MAUS"]).show() 
+##Realiza um filtro LINHA==1 para extrair apenas um linha de cada VARIÁVEL_CATEGÓRICA_QUE_ESPECIFICA_O_GRUPO

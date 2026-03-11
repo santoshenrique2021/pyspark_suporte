@@ -1,0 +1,10 @@
+#Casting
+##Aplicar cast de forma geral
+##Motivação: Mudar o tipo de dado. Normalmente, ele converte de string para um outro tipo.
+
+from pyspark.sql.types import XXXType
+
+
+df= df.withColumn("NOME_DA_COLUNA",df.NOME_DA_COLUNA.cast(XXXType()))
+
+#XXX - Double, Boolean, Integer, Date

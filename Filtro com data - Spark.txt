@@ -1,0 +1,18 @@
+#Objetivo: dividir a base (ou uma coluna) com base num critério de data
+#Procedimento fundamental para dividir a base original entre out of time (oot) e desenvolvimento (etapa de modelagem)  
+
+#df_oot - dataframe da base out of time
+#df_des - dataframe da base de desenvolvimento
+
+#A função lit cria uma coluna composta por uma constante que vai ser usada como condição na divisão das bases.
+
+from pyspark.sql.functions import to_date
+df_oot = df.filter(df.REF_DATE > to_date(SF.lit('XXX'), "yyyy-MM-dd"))
+##XXX - é uma data específica no formato ano, mês, e dia. Por exemplo, 2021-02-28.
+###Em df_oot sempre utiliza os períodos mais recentes
+
+
+df_des = df.filter(df.REF_DATE < to_date(SF.lit('XXX'), "yyyy-MM-dd"))
+##XXX - é uma data específica no formato ano, mês, e dia. Por exemplo, 2021-03-01.
+
+

@@ -1,0 +1,8 @@
+#Colocar a primeira data do mês
+##Motivação - já existe alguma coluna com uma data qualquer e se deseja colocar a primeira data do mês
+
+from pyspark.sql.functions import trunc
+df = df.withColumn("NOVA_REF_DATE", trunc(SF.col("REF_DATE"), "month"))
+
+## REF_DATE é a variável original de data que apresenta
+## NOVA_REF_DATE é a nova variável de data que apresenta o primeiro dia do mês 

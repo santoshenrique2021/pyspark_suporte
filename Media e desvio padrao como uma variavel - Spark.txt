@@ -1,0 +1,9 @@
+#Calcular a média e desvio padrão para obter dois objetos
+
+df_stats = df.select(
+   SF.mean(SF.col('VARIAVEL_DE_INTERESSE')).alias('mean'),
+   SF.stddev(SF.col('VARIAVEL_DE_INTERESSE')).alias('std')
+).collect() #recupera todos os elementos do dataframe como uma Arry do tipo linha
+
+mean = df_stats[0]['mean']#retorna o valor da primeira linha da coluna mean
+std = df_stats[0]['std']#retorna o valor da primeira linha da coluna std 

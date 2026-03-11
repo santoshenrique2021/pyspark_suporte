@@ -1,0 +1,6 @@
+#Aplicar o filtro para uma variável numérica
+##Foca na coluna (variável) numérica que se deseja aplicar o filtro
+
+df_v2 = df.filter(df.COLUNA_NUMÉRICA>XXX)
+
+#XXX - é o número que se deseja aplicar o filtro

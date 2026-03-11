@@ -1,0 +1,5 @@
+from pyspark.sql.functions import coalesce
+##Esta função é utilizada para substituir o valor nulo de uma coluna por outra. Assim, se df.X tem um valor nulo numa respectiva linha, então use o valor em df.Y.
+##Posso utilizar tal função ao criar uma nova variável que apresente tal ponto.
+df = df.withColumn("VARIAVEL", coalesce(df.VARIAVEL_1,df.VARIAVEL_2))
+

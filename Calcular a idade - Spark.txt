@@ -1,0 +1,8 @@
+#Calcular a idade de uma empresa (pessoa, ...)
+
+from pyspark.sql import functions as SF 
+
+df = df.withColumn("IDADE", SF.year("REF_DATE") - SF.year("ABERTURA"))
+
+##Sempre será REF_DATE menos alguma coisa
+##year - pode ser também month (mês) e day (dia) 

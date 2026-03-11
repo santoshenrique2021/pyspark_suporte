@@ -1,0 +1,4 @@
+#Função alias
+##Esta função da um apelido para um determinado nome da coluna
+
+df.select('VARIAVEL_A').alias('NOVO_NOME_VARIAVEL_A').show()

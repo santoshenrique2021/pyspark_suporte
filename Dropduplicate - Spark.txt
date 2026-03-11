@@ -1,0 +1,6 @@
+#Motivação - ver quantos elementos únicos existem numa coluna do dataframe
+
+df.dropDuplicates(["NOME_DA_VARIAVEL"]).count() 
+
+#Essa linha de comando diz quantas observações únicas existem no dataframe
+##Útil para analisar quantos CPF's ou CNPJ's são únicos em uma coluna.

@@ -1,0 +1,13 @@
+#Casting: string para data (casting date string to datetime)
+
+#Dica: criar uma coluna que vai receber as variáveis no formato de data
+
+from pyspark.sql.functions import to_date
+df = df.withColumn("NOME_DA_VARIAVEL_CRIADA", to_date(df.VARIAVEL_ORGINAL_DATA, "XXX"))      
+
+#XXX é como VARIAVEL_ORIGINAL_DATA está configurada, exemplo: dd/MM/yyyy. 
+##dd - dias
+##MM - mês
+##yyyy - ano
+
+##Também é necessário ter atenção no separador (/) entre dias, meses, e anos está.

@@ -1,0 +1,7 @@
+#Renomear o nome das colunas
+
+##Aplica a função withColumn,
+
+df = df.withColumn('NOVO_NOME_DA_VARIÁVEL',XXX)
+
+##XXX - aplica a operação de interesse. Exemplo: df.COLUNA_A*2

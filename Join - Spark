@@ -1,0 +1,9 @@
+#Fazer o join no Pyspark
+##Join com chave dupla
+
+df_join= df.join(df_2, (df.VARIAVEL_1 == df_2.VARIAVEL_A) & (df.VARIAVEL_2 == df_2.VARIAVEL_B) , how = 'xxx')
+
+##VARIAVEL_1 é a variável em df que vai ser utilizada como chave para ser comparada com VARIAVEL_A em df_2
+##VARIAVEL_2 é a variável em df que vai ser utilizada como chave para ser comparada com VARIAVEL_B em df_2
+
+how - especificar o tipo de join

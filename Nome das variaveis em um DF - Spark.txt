@@ -1,0 +1,2 @@
+#Nome das variáveis em um dataframe
+df.schema.names

@@ -1,0 +1,9 @@
+#Função regexp_replace
+#Objetivo: substituir um caracter por outro - exemplo: trocar vírgula por ponto
+##Pode ser aplicado para uma coluna específica
+import pyspark.sql.functions as SF
+
+df = df.withColumn('VARIAVEL_X', SF.regexp_replace('VARIAVEL_X', 'A', 'B'))
+
+#A = caracter a ser procurado (,)
+#B = caracter a ser subistituído (.)

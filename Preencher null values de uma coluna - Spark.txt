@@ -1,0 +1,3 @@
+#Preencher os null values de uma coluna por um valor específico.
+
+df = df.na.fill(value = VALOR_ESPECÍFICO, subset = ["NOME_DA_COLUNA"])

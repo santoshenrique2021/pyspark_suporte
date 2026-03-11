@@ -1,0 +1,3 @@
+#Converter o dataframe de Pyspark para Pandas
+
+df_pandas = df.toPandas()

@@ -1,0 +1,2 @@
+#Nome das colunas de um df
+df.columns

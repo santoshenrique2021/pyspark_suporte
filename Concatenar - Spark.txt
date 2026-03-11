@@ -1,0 +1,5 @@
+#Objetivo - Criar uma coluna através da junção de outras
+
+import pyspark.sql.functions as SF
+df = df.withColumn("NOME_DA_NOVA_VARIAVEL", SF.concat(SF.col("NOME_DA_COLUNA_A_SER_INCLUIDA"), 
+SF.concat(SF.col("NOME_DA_COLUNA_A_SER_INCLUIDA"), ...))

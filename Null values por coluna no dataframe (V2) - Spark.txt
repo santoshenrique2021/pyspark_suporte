@@ -1,0 +1,2 @@
+#Ver todos os valores nulos de uma coluna no dataframe
+df.select([SF.count(SF.when(SF.isnull(c), 1)).alias(c) for c in df.columns]).show()

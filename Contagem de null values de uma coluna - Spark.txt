@@ -1,0 +1,3 @@
+#Identificar o total de Null Values de uma coluna
+
+df.where(SF.col("NOME_DA_COLUNA").isNull()).count()

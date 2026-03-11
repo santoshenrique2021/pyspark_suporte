@@ -1,0 +1,6 @@
+#Arredondar uma coluna
+##Nota - O arredondamento deve ser feito com base numa coluna numérica
+
+df_2 = df.withColumn("VARIAVEL_NUMERICA", SF.round(df["VARIAVEL_NUMERICA"], XX))
+
+##XX quantidade de casas decimais (2,3,4,5,...)

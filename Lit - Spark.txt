@@ -1,0 +1,7 @@
+#A função lit em pyspark serve para criar uma coluna com valores constantes
+## Pode ser vista como uma forma de introduzir uma coluna no dataframe
+
+from pyspark.sql.functions import SF
+df = df.withColumn("NOME_DA_COLUNA_A_SER_ADICIONADA", SF.lit("XXX"))
+
+#XXX é o que você deseja inserir como valor constante. Pode ser um número ou string. Se for número, não vai entre aspas.

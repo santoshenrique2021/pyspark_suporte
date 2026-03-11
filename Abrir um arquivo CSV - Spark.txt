@@ -1,0 +1,15 @@
+#Ler um arquivo CSV como um dataframe
+
+df = spark.read.load("XXX", format  = "CSV", 
+sep ="\t", encoding = "utf-8", inferSchema = "false", header = "true")
+
+
+#XXX - caminho do S3 onde tem o arquivo que será visto
+
+* sep = representa o delimitador das colunas
+* inferSchema = "false" implica que todas as variáveis serão do tipo string
+* header = "true" representa que a primeira linha é o cabeçalho do dataframe
+* UTF-8 é o tipo de codificação binária
+
+
+

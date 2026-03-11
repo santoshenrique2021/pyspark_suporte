@@ -1,0 +1,8 @@
+#Identificar a primeira e última data.
+
+from pyspark.sql import functions as SF
+
+col_earlist_date = SF.min('VARIAVEL_DATA').alias('primeira_data')
+col_latest_date = SF.max('VARIAVEL_DATA').alias('ultima_data')
+df_result = df.select(col_earlist_date, col_latest_date) #df é o data frame que apresenta VARIAVEL_DATA
+df_result.show() 

@@ -1,0 +1,7 @@
+#Etapa 1 - ver a frequência de Null values para a variável ATIVIDADE PRINCIPAL
+#Etapa 2 - criar uma flag para as empresas que não tem preenchido a variável ATIVIDADE PRINCIPAL - FLAD_ATIVIDADE_PRINCIPAL (ajudou no entendimennto)
+#Etapa 3 - calcular a frequência da ATIVIDADE PRINCIPAL por estado - UF_ATIVIDADE_PRINCIPAL (utilizou a window function)
+#Etapa 4 - criar a coluna que vai ter a maior frequência da ATIVIDADE PRINCIPAL por estado - UF_ATIVIDADE_PRINCIPAL_MAIOR. Vai ter 29 números (utilizou a window function) 
+#Etapa 5 - criar uma variável flag quando a ATIVIDADE PRINCIPAL da empresa apresentar a maior frequência no seu respectivo estado - FLAG_ATIVIDADE_PRINCIPAL_MAX_UF
+
+           

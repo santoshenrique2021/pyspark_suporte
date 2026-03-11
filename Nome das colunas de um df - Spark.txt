@@ -1,0 +1,3 @@
+#Nome das colunas de um df
+
+df.schema.names

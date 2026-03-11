@@ -1,0 +1,7 @@
+#Utilizava a função when
+##Essa função é similar ao if else
+###Dica: vai se criar uma variável que vai receber a condição
+df = df.withColumn("VARIAVEL_CRIADA", SF.when(df.VARIAVEL_COMPARADA XX "CLIENTE BOM", YY).otherwise(ZZ))
+
+#XX pode ser ==, >, <. != - o que julgar ser relevante
+#YY - se a condição é atendida, então a VARIAVEL_CRIADA recebe YY, caso contrário o seu valor é ZZ.

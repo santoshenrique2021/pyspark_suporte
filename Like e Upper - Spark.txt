@@ -1,0 +1,17 @@
+#Função LIKE
+##Plus: Função upper
+##Motivação - ver alguma característica numa string
+
+df.where(SF.upper("df.NOME_DA_COLUNA").like('%XXXX%')).show()
+
+#A função upper transforma as letras minúsculas em maiúsculas.
+
+#Contexto:
+##Quando tiver '%XXX%' - então o código vai procurar na coluna especificada as observações que tem escrito XXX.
+##Quando tiver 'XXX%' - então o código vai procurar na coluna especificada as observações que começam com XXX.
+##Quando tiver '%XXX' - então o código vai procurar na coluna especificada as observações que terminam com XXX.
+
+
+#Retorno de df.where(SF.upper("df.NOME_DA_COLUNA").like('%XXXX%')).show()
+##Vai retornar só as observações cuja coluna analisada apresenta a string XXXX - seja no começo ou no fim da string. Assim, em algum ponto em que a String apresente isso, ela retorna.
+

@@ -1,0 +1,6 @@
+#Motivação: Realizar múltiplas condições
+
+df = df.filter((df.VARIAVEL_1 XX "referência de comparação") Y (df.VARIAVEL_2 XX "referência de comparação") Y (df.VARIAVEL_3 XX "referência de comparação"))
+
+##XX - pode ser >, <, ==, !=
+## Y - pode ser & (condição de e), | (condição de ou), ! (condição de não)

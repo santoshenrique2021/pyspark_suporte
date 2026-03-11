@@ -1,0 +1,21 @@
+#Criar um dataframe
+
+##O procedimento é dividido em duas etapas:
+##Etapa 1 - criar uma lista
+##Etapa 2 - desta lista, um dataframe é criado através da função spark.createDataFrame
+
+#Cada linha da lista incorpora as observações de uma variável 
+#As observações são definidas entre () e separadas por vírgual
+
+l = [
+("Informação 1", XX, XY, XZ, "Informação 2", "Informação 3"),
+("Informação 1", XX, XY, XZ, "Informação 2", "Informação 3"),
+("Informação 1", XX, XY, XZ, "Informação 2", "Informação 3")
+]
+
+##Nota - a informação contiga na string vem entre "".
+
+df = spark.createDataFrame(l,
+"Nome_DA_VARIVEL: tipo, 
+Nome_DA_VARIVEL: tipo, Nome_DA_VARIVEL: tipo, Nome_DA_VARIVEL: tipo, Nome_DA_VARIVEL: tipo, 
+Nome_DA_VARIVEL: tipo, Nome_DA_VARIVEL: tipo")

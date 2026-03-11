@@ -1,0 +1,21 @@
+#Motivação - saber o percentual de null values para cada coluna do dataframe e remover as colunas acima de um percentual definido
+
+##Dica - Usar o list e dictionary comprehension 
+
+###tot - total de observações
+
+#Etapa 1 - se cria um dicionário a partir de um list comprehension
+df_2 = df.select([(SF.count(SF.when(SF.col(c).isNull(), c))/tot).alias(c) for c in df.columns]).collect()[0].asDict() 
+
+# [(SF.count(SF.when(SF.col(c).isNull(), c))/tot).alias(c) for c in df.columns] - essa expressão vai varrer o percentual de null values para cada coluna
+# [(SF.count(SF.when(SF.col(c).isNull(), c))/tot).alias(c) for c in df.columns] - list comprehension
+
+#.collect()[0].asDict() - objeto construído é um dataframe e dele se forma uma lista - collect()[0] - da lista se forma um dicionário - asDict().
+
+#Etapa 2 - se obtém quais as colunas devem ser excluídas através de um dictionary comprehension
+##Um dicionário é formado por key e value
+colunas_nulas = [key for key, value in df_2.items() if value > 0.3] #aqui vai me dizer quais as colunas precisam ser removidas
+###Eu quero o nome das colunas, ou seja, key
+
+#Etapa 3 - vou criar um novo dataframe sem as colunas indicadas na etapa 2
+base_jur = df.drop(*colunas_nulas) #quando coloca o * , o output de colunas_nulas fica uma string

@@ -1,0 +1,12 @@
+#Frequência Absoluta e Relativa
+##Motivação - Calcular a frequêcia absoluta e relativa de uma variável categórica
+
+##Dica - aplica groupBy na variável categórica de interesse.
+##Dica 2 - cria um novo dataframe para apresenta os resultados, ou seja, a tabela de frequência.
+
+from pyspark.sql import functions as SF #Importar o módulo functions
+
+tot = df.count() #total de observações (útil para a frequência relativa)
+
+df_1 = df.groupBy("VARIAVEL_CATEGORICA").count().withColumnRenamed('count', 'FREQ_ABSOLUTA').withColumn('FREQ_RELATIVA %', SF.round(SF.col('FREQ_ABSOLUTA') / tot * 100,2)) 
+df_1.show()

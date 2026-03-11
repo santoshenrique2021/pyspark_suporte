@@ -1,0 +1,27 @@
+#Instalar SPARK no windows
+#Etapa 1 - Instalar JAVA
+https://www.java.com/pt-BR/download/
+#Etapa 2 - Instalar Pyhthon (anaconda)
+#Etapa 3 - Baixar o Spark (3.3.1) #Atenção no hadoop 2.7
+https://spark.apache.org/downloads.html #Este arquivo está no formato tgz
+#Etapa 4
+#Escrever no prompt de comando
+pip install findspark
+#Etapa 5 - Instalar winutils (hadoop 2.7)
+https://github.com/steveloughran/winutils/tree/master/hadoop-2.7.1/bin
+#baixar o arquivo winutils.exe
+#Etapa 6
+#Ir na pasta do spark
+#criar um pasta chamada hadoop
+#criar uma pasta chamada bin
+#dentro dela coloca winutils.exe
+
+import os
+os.environ["SPARK_HOME"] = "C:\spark\spark-3.1.2-bin-hadoop2.7" #Pasta onde o spark está salva na máquina
+
+import findspark
+findspark.init()
+
+from pyspark.sql import SparkSession #Importar a seção do spark
+
+spark = SparkSession.builder.master(‘local[*]’).appName("Iniciando com Spark").getOrCreate() #criar a seção do spark

@@ -1,0 +1,8 @@
+#Montar um dataframe do zero
+data = [
+    ('ELEMENTO_1', 'ELEMENTO_2', 'ELEMENTO_3'), 
+    ('ELEMENTO_1', 'ELEMENTO_2', 'ELEMENTO_3'), 
+    ('ELEMENTO_1', 'ELEMENTO_2', 'ELEMENTO_3')] #Aqui é o preenchimento das linhas/Neste contexto os elementos são todos string
+
+colNames = ['VARIAVEL_1', 'VARIAVEL_2', 'VARIAVEL_3'] #Aqui é o preenchimento das colunas
+df = spark.createDataFrame(data, colNames)

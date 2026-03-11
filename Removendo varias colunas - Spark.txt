@@ -1,0 +1,6 @@
+#Removendo várias colunas
+col_remov = ["YY","XX"] 
+
+##YY e XX são colunas que devem ser retiradas do dataframe
+
+df_2 = df.drop(*col_remov)

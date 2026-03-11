@@ -1,0 +1,4 @@
+#Excluir um level de uma variável categórica no DF
+##Nota: Uma variável categórica é dividida em levels
+
+df.where(SF.col("NOME_DA_COLUNA")!='NOME_DO_LEVEL')

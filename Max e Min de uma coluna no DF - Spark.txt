@@ -1,0 +1,7 @@
+#Valor máximo
+
+df.agg({'NOME_DA_COLUNA_NUMÉRICA': 'max'}).show()
+
+#Valor mínimo
+
+df.agg({'NOME_DA_COLUNA_NUMÉRICA': 'min'}).show()

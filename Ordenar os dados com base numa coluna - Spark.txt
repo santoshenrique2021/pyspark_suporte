@@ -1,0 +1,12 @@
+#Ordenar os dados com base numa variável de um dataframe
+
+##Exemplo - Ordenar os dados via datas, ref_date, quintil, decil, ou outro critério.
+##Ordenar do menor para o maior - crescente
+
+df.sort("NOME_DA_VARIAVEL").show()
+
+##Se quiser colocar na ordem inversa a variável - do maior para o menor
+df.sort(SF.col("NOME_DA_VARIAVEL").desc())
+
+##Se quiser colocar na ordem inversa a variável - do menor para o maior
+df.sort(SF.col("NOME_DA_VARIAVEL").asc())

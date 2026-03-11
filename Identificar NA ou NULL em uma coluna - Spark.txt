@@ -1,0 +1,8 @@
+#Identificar NA ou NULL em uma coluna
+
+##Contar quantos existem (caso existam)
+
+from pyspark.sql import functions as SF
+
+df.filter(df.NOME_DA_VARIAVEL.isNull() | SF.isnan(df.NOME_DA_VARIAVEL)).count()
+

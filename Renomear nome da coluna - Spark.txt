@@ -1,0 +1,5 @@
+#Renomear o nome das colunas
+
+##Aplica a função withColumnRenamed,
+
+df = df.withColumnRenamed('NOME_ORIGINAL','NOME_EDITADO')

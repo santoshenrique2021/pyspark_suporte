@@ -1,0 +1,5 @@
+#Frequência absoluta
+##Com este código é possível saber a frequência absoluta e os níveis de uma variável categórica.
+
+df.groupBy("VARIÁVEL_CATEGÓRICA_DE_INTERESSE").count().show()
+

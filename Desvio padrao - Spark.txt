@@ -1,0 +1,3 @@
+#Desvio padrão de uma coluna de um data frame
+
+sd = df.agg({'NOME_DA_COLUNA': 'stddev'}) #desvio padrão

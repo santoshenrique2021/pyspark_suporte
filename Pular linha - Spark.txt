@@ -1,0 +1,4 @@
+#Pular linha ao digitar um código
+coloca \
+
+df\

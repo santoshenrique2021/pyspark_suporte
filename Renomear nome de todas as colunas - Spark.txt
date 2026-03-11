@@ -1,0 +1,10 @@
+#Mudar o nome de todas as colunas
+##OBS1 - o nome original das colunas só muda o index. Por exemplo:
+##c1, c2, c3, ...
+
+lista =['NOVO_NOME_COLUNA_1', 'NOVO_NOME_COLUNA_2', 'NOVO_NOME_COLUNA_3', ...]
+
+	for index, colName in enumerate (lista):
+	df = df.withColumnRenamed(f"c{index}", colName)
+
+df.columns
